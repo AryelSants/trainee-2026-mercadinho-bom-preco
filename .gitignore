@@ -1,0 +1,38 @@
+# Dependências (frontend)
+node_modules/
+
+# Build
+dist/
+build/
+bin/
+obj/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+*.pem
+*.key
+
+# Banco local e backups
+*.sqlite
+*.bak
+*.dump
+backups/
+
+# IDE e sistema operacional
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
+
+# Logs e testes
+*.log
+logs/
+coverage/
+TestResults/
